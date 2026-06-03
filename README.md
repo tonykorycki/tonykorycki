@@ -3,7 +3,7 @@
 Electrical and Computer Engineering student at NYU Tandon. I build things close to the hardware: FPGA accelerators, robotics, embedded firmware, and custom silicon. I'm most interested in the problems where the stack is truly vertical and you can optimize across the entire system, from the transistor level to the software running on top of it.
 
 **Currently:**
-- Incoming FPGA Engineering Intern at ICEYE working in RF domain in Synthetic Aperture Radar (SAR) satellites,
+- Incoming FPGA Engineering Intern at ICEYE working with Synthetic Aperture Radar (SAR) satellites,
 - Leading electrical engineering on the NYU Robotic Design Team (NASA Lunabotics)
 - Designing a radar inference ASIC for the NYU Processor Design Team's 2026–27 SkyWater 130nm tapeout
 - Building a self-balancing robot on ZephyrRTOS + custom PCB for fun
