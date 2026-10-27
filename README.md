@@ -1,12 +1,12 @@
 # Antoni Korycki
 
-Electrical and Computer Engineering student at NYU Tandon.
+Electrical and Computer Engineering student at NYU Tandon
 
 **Currently:**
-- FPGA Engineering Intern at ICEYE working with Synthetic Aperture Radar satellites,
-- Designing a radar inference ASIC for the NYU Processor Design Team's 2026–27 SkyWater 130nm tapeout
+- Conducting research at NYU's Realise Lab, optimizing and formally verifying new Hardware Priority Queue architectures
+- Doing verification for NYU Processor Design Team's 2026–27 RISC-V CPU, including a UVM environment
 - Building a self-balancing robot on ZephyrRTOS + custom PCB for fun
-- Joining the control team of NYU ARC Robotics: Team Ultraviolet this fall
+- Writing embedded software as an engineer on the control team of NYU ARC Robotics: Team Ultraviolet
 
 ---
 
